@@ -6,7 +6,7 @@ Free, unofficial checker for Japan travelers: **will my suitcase fit on the Shin
 - Checker (GitHub Pages): https://akiba-labs.github.io/japan-luggage/
 - API: `GET/POST /api/check`, `GET /api/rules`, `/openapi.json`, `/llms.txt`, `/.well-known/ai-plugin.json`
 - Share pages: `/r?l=75&w=50&h=30&kg=22&f=tokyo&t=kyoto&line=tokaido` with `/og` cards
-- MCP: `japan_luggage_check` on https://free-agent-tools.vercel.app/mcp
+- MCP: `japan_luggage_check`. Agent API: coming back soon
 
 Free, no key, CORS open. Educational estimate, not affiliated with Yamato, JR or any airport.
 
