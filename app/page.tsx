@@ -97,7 +97,7 @@ const faq: FaqItem[] = [
     q: "Is there a free API for Japan luggage rules and Yamato forwarding prices?",
     a: isGithubPages
       ? API_PAUSED_NOTE
-      : `Yes, this one. Free, no key, CORS open: GET ${PUBLIC_URL}/api/check?lengthCm=75&widthCm=50&heightCm=30&weightKg=22&from=tokyo&to=kyoto&line=tokaido returns the Shinkansen verdict, Yamato size class, cash and cashless price, and sources. Full tables at ${PUBLIC_URL}/api/rules, OpenAPI at ${PUBLIC_URL}/openapi.json, and the japan_luggage_check tool on https://free-agent-tools.vercel.app/mcp.`,
+      : `Yes, this one. Free, no key, CORS open: GET ${PUBLIC_URL}/api/check?lengthCm=75&widthCm=50&heightCm=30&weightKg=22&from=tokyo&to=kyoto&line=tokaido returns the Shinkansen verdict, Yamato size class, cash and cashless price, and sources. Full tables at ${PUBLIC_URL}/api/rules, OpenAPI at ${PUBLIC_URL}/openapi.json, and the japan_luggage_check tool. Agent API: coming back soon.`,
   },
 ];
 
@@ -168,11 +168,7 @@ export default function HomePage() {
             <code className="rounded bg-panel px-1.5 py-0.5 font-mono text-xs text-foreground">GET {PUBLIC_URL}/api/check?totalCm=170&amp;weightKg=20&amp;from=kyoto&amp;to=kix&amp;line=tokaido</code> or POST JSON. Also{" "}
             <a className="underline underline-offset-2 hover:text-foreground" href="/api/rules">/api/rules</a>,{" "}
             <a className="underline underline-offset-2 hover:text-foreground" href="/openapi.json">/openapi.json</a>,{" "}
-            <a className="underline underline-offset-2 hover:text-foreground" href="/llms.txt">/llms.txt</a>, and the MCP tool on{" "}
-            <a className="underline underline-offset-2 hover:text-foreground" href="https://free-agent-tools.vercel.app/" target="_blank" rel="noopener noreferrer">
-              free-agent-tools
-            </a>
-            .
+            <a className="underline underline-offset-2 hover:text-foreground" href="/llms.txt">/llms.txt</a>. Agent API: coming back soon.
           </p>
         )}
       </section>
